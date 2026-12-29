@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hardwired</title>
+    <meta name="description" content="Hardwired: wire up a network, sell files, survive break-ins." />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="view">
+      <canvas id="cv"></canvas>
+      <div id="world"></div>
+      <div id="bugs"></div>
+    </div>
+    <div id="hud">
+      <div class="r" id="hr"></div>
+      <div id="crumb" hidden></div>
+      <div id="hint" aria-live="polite"></div>
+    </div>
+    <div id="quick"></div>
+    <button id="max" data-a="max" hidden></button>
+    <div id="bar"><div></div></div>
+    <div id="toast" aria-live="polite"></div>
+    <dialog id="dlg" aria-labelledby="dt"></dialog>
+    <script src="engine.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>
