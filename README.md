@@ -1,14 +1,12 @@
 # Hardwired
 
-An incremental automation game. Wire nodes together to grab, treat and sell files, build Rigs out of real parts, keep intruders off your cables, and reboot into places with their own physics.
+An incremental automation game. Wire nodes together to grab, treat and sell files, build Rigs out of real parts, keep intruders off your cables, and reboot into places with their own physics. It is based off the game "Upload Labs" and pulled from the open-source wiki page.
 
 Plain HTML, CSS and JavaScript. No build step and nothing to install.
 
 ## Run it
 
 Open `index.html` in a browser. It works from a folder, and it plays by touch or mouse.
-
-To host it on GitHub Pages: **Settings > Pages > Deploy from a branch**, then pick `main` and `/ (root)`.
 
 ## Files
 
